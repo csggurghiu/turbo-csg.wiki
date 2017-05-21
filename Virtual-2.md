@@ -1,0 +1,1 @@
+Virtuala clasa
